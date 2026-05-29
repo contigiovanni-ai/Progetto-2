@@ -1,0 +1,16 @@
+C:\Users\conti.giovanni\Desktop\VideoGiochi\VideoGiochi\VideoGiochi\VideoGiochi\bin\Debug\net9.0-windows\VideoGiochi.exe
+C:\Users\conti.giovanni\Desktop\VideoGiochi\VideoGiochi\VideoGiochi\VideoGiochi\bin\Debug\net9.0-windows\VideoGiochi.deps.json
+C:\Users\conti.giovanni\Desktop\VideoGiochi\VideoGiochi\VideoGiochi\VideoGiochi\bin\Debug\net9.0-windows\VideoGiochi.runtimeconfig.json
+C:\Users\conti.giovanni\Desktop\VideoGiochi\VideoGiochi\VideoGiochi\VideoGiochi\bin\Debug\net9.0-windows\VideoGiochi.dll
+C:\Users\conti.giovanni\Desktop\VideoGiochi\VideoGiochi\VideoGiochi\VideoGiochi\bin\Debug\net9.0-windows\VideoGiochi.pdb
+C:\Users\conti.giovanni\Desktop\VideoGiochi\VideoGiochi\VideoGiochi\VideoGiochi\obj\Debug\net9.0-windows\VideoGiochi.Form1.resources
+C:\Users\conti.giovanni\Desktop\VideoGiochi\VideoGiochi\VideoGiochi\VideoGiochi\obj\Debug\net9.0-windows\VideoGiochi.csproj.GenerateResource.cache
+C:\Users\conti.giovanni\Desktop\VideoGiochi\VideoGiochi\VideoGiochi\VideoGiochi\obj\Debug\net9.0-windows\VideoGiochi.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\conti.giovanni\Desktop\VideoGiochi\VideoGiochi\VideoGiochi\VideoGiochi\obj\Debug\net9.0-windows\VideoGiochi.AssemblyInfoInputs.cache
+C:\Users\conti.giovanni\Desktop\VideoGiochi\VideoGiochi\VideoGiochi\VideoGiochi\obj\Debug\net9.0-windows\VideoGiochi.AssemblyInfo.cs
+C:\Users\conti.giovanni\Desktop\VideoGiochi\VideoGiochi\VideoGiochi\VideoGiochi\obj\Debug\net9.0-windows\VideoGiochi.csproj.CoreCompileInputs.cache
+C:\Users\conti.giovanni\Desktop\VideoGiochi\VideoGiochi\VideoGiochi\VideoGiochi\obj\Debug\net9.0-windows\VideoGiochi.dll
+C:\Users\conti.giovanni\Desktop\VideoGiochi\VideoGiochi\VideoGiochi\VideoGiochi\obj\Debug\net9.0-windows\refint\VideoGiochi.dll
+C:\Users\conti.giovanni\Desktop\VideoGiochi\VideoGiochi\VideoGiochi\VideoGiochi\obj\Debug\net9.0-windows\VideoGiochi.pdb
+C:\Users\conti.giovanni\Desktop\VideoGiochi\VideoGiochi\VideoGiochi\VideoGiochi\obj\Debug\net9.0-windows\VideoGiochi.genruntimeconfig.cache
+C:\Users\conti.giovanni\Desktop\VideoGiochi\VideoGiochi\VideoGiochi\VideoGiochi\obj\Debug\net9.0-windows\ref\VideoGiochi.dll

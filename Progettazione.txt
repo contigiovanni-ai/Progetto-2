@@ -1,0 +1,56 @@
+PROGETTAZIONE
+
+
+Avvio: Crea i 10 giochi, li inserisce nella lista Giochi e popola le ComboBox.
+
+Aggiunta Giocatori: Registra i partecipanti nella lista Ora, evitando campi vuoti e doppioni. Raggiunto il numero massimo per il gioco scelto, attiva il tasto "Gioca".
+
+Partita: Avvia il Round, nasconde i menu e usa un oggetto Random per simulare vittorie e punteggi. Mostra i risultati a schermo e li salva.
+
+Classifiche: Al click su "Mostra", legge la scelta del menu. Mostra l'elenco di tutti i nickname registrati o, se si sceglie un gioco specifico, estrae dallo storico i dati "spezzandoli" con una virgola.
+
+2. LE PROCEDURE (void)
+Non restituiscono valori, modificano solo l'interfaccia grafica o le liste.
+
+Plaintext
+                  ------------------------
+                  |   NOME PROCEDURA     |
+ Parametri ------>|                      |------> Esce senza ritornare
+ in ingresso      |  Modifica la grafica |        alcun valore (void)
+                  ------------------------
+InserisciGiochi(): Prende i titoli dalla lista Giochi e li inserisce nel menu comboGiochi.
+
+VisualizzaListaGiochi(): Inserisce la voce "Giocatori" e tutti i titoli dei giochi in comboScelta per le classifiche.
+
+PresentaProfilo(): Blocca la scelta del gioco e mostra i campi di testo per inserire l'anagrafica del giocatore.
+
+PulisciSchermata(): Nasconde tutti i controlli della registrazione per fare spazio ai risultati della partita.
+
+Rimetti(): Fa l'opposto di PulisciSchermata; ripristina i controlli iniziali per una nuova partita.
+
+RimettiSchermo(): Spegne la visibilità delle 10 Label dei punteggi e dei tasti di fine partita.
+
+StampaGiocatori(): Mostra nella ListBox i nickname di tutti i partecipanti storici registrati.
+
+MostraClassifica(): Apre o chiude la ListBox delle classifiche e sceglie quale metodo di stampa avviare in base alla selezione.
+
+StampaListaGiochi(string titolo): Cerca nello storico le partite di un gioco, le "spezza" tramite la virgola e mostra i punteggi a schermo.
+
+3. LE FUNZIONI (Con valore di ritorno)
+Prendono dati in ingresso, fanno controlli e restituiscono un valore tramite return.
+
+Plaintext
+                  ------------------------
+                  |     NOME FUNZIONE    |
+ Parametri ------>|                      |------> Ritorna un valore
+ in ingresso      |  Esegue un calcolo   |        (int, bool, List)
+                  ------------------------
+ControlloGiocatori(string Gioco): Riceve il nome di un gioco e ritorna un intero (int) con il numero di giocatori necessari.
+
+ControlloGiochi(string titolo): Cerca un titolo tra i match svolti e ritorna un booleano (true/false) se trova o meno delle partite.
+
+AggiungiGiocatori(Label lb): Valida i campi, inserisce l'utente se c'è posto e ritorna la lista Ora aggiornata.
+
+Round(string titolo): Attiva la grafica dei punteggi e ritorna la lista Listarisultati compilata dopo il match.
+
+CaricaPunteggi(..., int n): Genera via Random punti e vittorie per n utenti, aggiorna i testi e ritorna la lista dei risultati.

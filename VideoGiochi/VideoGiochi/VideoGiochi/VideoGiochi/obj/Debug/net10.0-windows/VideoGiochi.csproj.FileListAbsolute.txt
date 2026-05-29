@@ -1,0 +1,16 @@
+C:\Users\Principale\Desktop\VideoGiochi\VideoGiochi\bin\Debug\net10.0-windows\VideoGiochi.exe
+C:\Users\Principale\Desktop\VideoGiochi\VideoGiochi\bin\Debug\net10.0-windows\VideoGiochi.deps.json
+C:\Users\Principale\Desktop\VideoGiochi\VideoGiochi\bin\Debug\net10.0-windows\VideoGiochi.runtimeconfig.json
+C:\Users\Principale\Desktop\VideoGiochi\VideoGiochi\bin\Debug\net10.0-windows\VideoGiochi.dll
+C:\Users\Principale\Desktop\VideoGiochi\VideoGiochi\bin\Debug\net10.0-windows\VideoGiochi.pdb
+C:\Users\Principale\Desktop\VideoGiochi\VideoGiochi\obj\Debug\net10.0-windows\VideoGiochi.Form1.resources
+C:\Users\Principale\Desktop\VideoGiochi\VideoGiochi\obj\Debug\net10.0-windows\VideoGiochi.csproj.GenerateResource.cache
+C:\Users\Principale\Desktop\VideoGiochi\VideoGiochi\obj\Debug\net10.0-windows\VideoGiochi.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Principale\Desktop\VideoGiochi\VideoGiochi\obj\Debug\net10.0-windows\VideoGiochi.AssemblyInfoInputs.cache
+C:\Users\Principale\Desktop\VideoGiochi\VideoGiochi\obj\Debug\net10.0-windows\VideoGiochi.AssemblyInfo.cs
+C:\Users\Principale\Desktop\VideoGiochi\VideoGiochi\obj\Debug\net10.0-windows\VideoGiochi.csproj.CoreCompileInputs.cache
+C:\Users\Principale\Desktop\VideoGiochi\VideoGiochi\obj\Debug\net10.0-windows\VideoGiochi.dll
+C:\Users\Principale\Desktop\VideoGiochi\VideoGiochi\obj\Debug\net10.0-windows\refint\VideoGiochi.dll
+C:\Users\Principale\Desktop\VideoGiochi\VideoGiochi\obj\Debug\net10.0-windows\VideoGiochi.pdb
+C:\Users\Principale\Desktop\VideoGiochi\VideoGiochi\obj\Debug\net10.0-windows\VideoGiochi.genruntimeconfig.cache
+C:\Users\Principale\Desktop\VideoGiochi\VideoGiochi\obj\Debug\net10.0-windows\ref\VideoGiochi.dll
